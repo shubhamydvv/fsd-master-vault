@@ -91,7 +91,7 @@ Each experiment is self-contained. To run the entire suite:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/thatcoderchic/fsd-master-vault.git
+   git clone https://github.com/shubhamydvv/fsd-master-vault.git
    ```
 2. Navigate to an experiment:
    ```bash
